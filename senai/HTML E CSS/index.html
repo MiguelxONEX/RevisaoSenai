@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercícios HTML + CSS</title>
+  <!-- Link para o CSS externo -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <h1>Exercícios HTML + CSS</h1>
+
+  <header class="cartao hover-change">
+    <h3>Meu Site</h3>
+    <nav class="navbar">
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="hamburger">☰</label>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <section class="cartao hover-change">
+    <h2>1. Título, Parágrafo e Imagem</h2>
+    <h3>Meu Título</h3>
+    <p>Este é um parágrafo de exemplo.</p>
+    <img src="https://via.placeholder.com/300x150" alt="Imagem de exemplo">
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>2. Formulário com Input, Textarea e Select</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Digite seu nome" name="nome">
+      <textarea placeholder="Digite sua mensagem" name="mensagem"></textarea>
+      <select name="opcao">
+        <option>Opção 1</option>
+        <option>Opção 2</option>
+        <option>Opção 3</option>
+      </select>
+      <button class="btn-blue" type="button">Enviar</button>
+    </form>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>3. Tabela com 3 colunas e 4 linhas</h2>
+    <table>
+      <tr>
+        <th>Coluna 1</th>
+        <th>Coluna 2</th>
+        <th>Coluna 3</th>
+      </tr>
+      <tr>
+        <td>1A</td><td>1B</td><td>1C</td>
+      </tr>
+      <tr>
+        <td>2A</td><td>2B</td><td>2C</td>
+      </tr>
+      <tr>
+        <td>3A</td><td>3B</td><td>3C</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>4. Link para outro site</h2>
+    <a href="https://www.google.com" target="_blank">Ir para o Google</a>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>4.1 Exemplo usando display:flex</h2>
+    <div class="flex-row">
+      <div class="flex-item cartao">Caixa A — alinhada com flex</div>
+      <div class="flex-item cartao">Caixa B — alinhada com flex</div>
+    </div>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>5. Tags Semânticas</h2>
+    <header>
+      <h3>Meu Site</h3>
+    </header>
+    <main>
+      <p>Conteúdo dentro da tag &lt;main&gt;.</p>
+    </main>
+    <footer>
+      <p>© 2025 - Meu Site</p>
+    </footer>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>6. Lista Ordenada</h2>
+    <ol>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+      <li>Item 4</li>
+      <li>Item 5</li>
+    </ol>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>7. Campo type="email"</h2>
+    <form class="contact-form">
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+      <button type="submit" class="btn-blue">Enviar</button>
+    </form>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>8. Botão que não faz nada</h2>
+    <button class="btn-blue" type="button">Botão</button>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>9. Vídeo do YouTube</h2>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="cartao hover-change">
+    <h2>10. Formulário Completo de Cadastro</h2>
+    <form class="contact-form">
+      <label>Nome:</label>
+      <input type="text" name="nome" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Senha:</label>
+      <input type="password" name="senha" required>
+
+      <label>Data de Nascimento:</label>
+      <input type="date" name="nascimento">
+
+      <label>Gênero:</label>
+      <select name="genero">
+        <option>Masculino</option>
+        <option>Feminino</option>
+        <option>Outro</option>
+      </select>
+
+      <label>Sobre você:</label>
+      <textarea name="sobre"></textarea>
+
+      <button type="submit" class="btn-blue">Cadastrar</button>
+    </form>
+  </section>
+
+  <!-- 8) Botão posicionado (absolute) -->
+  <button class="btn-blue fixed-corner-btn">Botão</button>
+
+</body>
+</html>

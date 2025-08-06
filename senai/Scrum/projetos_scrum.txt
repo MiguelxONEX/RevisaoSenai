@@ -1,0 +1,67 @@
+Projetos – Iniciante (Scrum + documentação)
+
+1) O que é Scrum? (2 frases)
+Scrum é um framework ágil para gerenciar e desenvolver projetos de forma iterativa e incremental.
+Ele organiza o trabalho em ciclos curtos chamados sprints, promovendo colaboração constante e adaptação rápida a mudanças.
+
+2) Três papéis no Scrum
+- Product Owner (PO): responsável por definir o que o time vai construir, priorizar o backlog e garantir que o produto entregue tenha valor para o cliente.
+- Scrum Master: facilita o processo Scrum, remove impedimentos e ajuda o time a seguir as práticas ágeis.
+- Time de Desenvolvimento: grupo multifuncional que cria o produto de acordo com o backlog e critérios definidos.
+
+3) O que é um backlog + exemplo
+O backlog é uma lista priorizada de tudo que deve ser desenvolvido no projeto. Pode incluir novas funcionalidades, melhorias e correções.
+Exemplo (Backlog do App de Tarefas):
+1. Criar tela de cadastro de usuário.
+2. Implementar função de adicionar tarefas.
+3. Permitir marcar tarefa como concluída.
+
+4) Planejamento de Sprint (1 semana)
+Dia  | Atividade Planejada
+Seg  | Reunião de planejamento do sprint, iniciar tarefa 1
+Ter  | Desenvolvimento da tarefa 1, iniciar tarefa 2
+Qua  | Continuação tarefa 2, testes iniciais
+Qui  | Finalizar tarefa 2, iniciar tarefa 3
+Sex  | Finalizar tarefa 3, testes finais, revisão
+
+5) Cronograma simples de projeto
+Etapa                   | Início | Fim    | Responsável
+Levantamento de requisitos | 05/08 | 06/08 | João
+Desenvolvimento         | 07/08 | 14/08 | Equipe Dev
+Testes                  | 15/08 | 16/08 | Ana
+Entrega final           | 17/08 | 17/08 | João
+
+6) O que deve conter em um Documento de Requisitos
+- Objetivo do sistema
+- Requisitos funcionais (o que o sistema deve fazer)
+- Requisitos não funcionais (desempenho, segurança, etc.)
+- Regras de negócio
+- Fluxos e diagramas
+- Critérios de aceitação
+
+7) User Story (exemplo para app de tarefas)
+Como usuário, quero adicionar uma nova tarefa com data de conclusão para organizar melhor meu dia.
+
+8) Fluxograma simples de sistema de login
+[Início]
+   ↓
+[Usuário digita login e senha]
+   ↓
+[Validar credenciais]
+   ↓         ↓
+[Correto?]--Não-->[Mostrar mensagem de erro]-->[Fim]
+   ↓ Sim
+[Acessar sistema]
+   ↓
+[Fim]
+
+9) Quadro Kanban (3 tarefas em andamento)
+A Fazer             | Em Andamento               | Concluído
+Criar tela de login | Implementar autenticação   | Criar logo do app
+Ajustar layout      | Integrar com banco de dados| 
+                    | Criar função logout        | 
+
+10) Boas práticas de documentação de sistemas
+1. Usar linguagem clara e objetiva.
+2. Manter a documentação atualizada conforme o projeto evolui.
+3. Incluir exemplos, diagramas e fluxos para facilitar o entendimento.

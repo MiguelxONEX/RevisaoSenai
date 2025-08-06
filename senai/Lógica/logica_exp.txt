@@ -1,0 +1,76 @@
+Lógica de Programação - Explicações Passo a Passo
+
+1) Algoritmo que recebe um número e informa se ele é positivo ou negativo
+
+Explicação:
+O algoritmo deve ler um número e verificar se ele é maior que zero, menor que zero ou igual a zero.
+- Se for maior que zero, o número é positivo.
+- Se for menor que zero, o número é negativo.
+- Se for igual a zero, o número é zero (nem positivo nem negativo).
+
+Passos:
+1. Receber o número do usuário.
+2. Comparar o número com zero.
+3. Informar o resultado baseado na comparação.
+
+-----------------------------------------
+
+2) Algoritmo que lê dois valores e diz qual é o maior
+
+Explicação:
+Temos dois valores e queremos saber qual deles é maior.
+- Se o primeiro valor for maior, ele é o maior.
+- Se o segundo for maior, ele é o maior.
+- Se forem iguais, avisamos que os valores são iguais.
+
+Passos:
+1. Receber os dois números.
+2. Comparar os números entre si.
+3. Informar qual é maior ou se são iguais.
+
+-----------------------------------------
+
+3) Mostrar a tabuada do número 7
+
+Explicação:
+A tabuada é uma lista de multiplicações do número 7 pelos números de 1 até 10.
+Para cada número de 1 a 10, multiplicamos pelo 7 e mostramos o resultado.
+
+Passos:
+1. Para cada número de 1 a 10:
+2. Multiplicar esse número por 7.
+3. Mostrar o resultado da multiplicação na forma "7 x i = resultado".
+
+-----------------------------------------
+
+4) Contar de 1 a 100 e informar se o número é par
+
+Explicação:
+Para cada número entre 1 e 100, verificamos se ele é par ou ímpar.
+- Um número é par se a divisão dele por 2 resultar em resto 0.
+- Caso contrário, é ímpar.
+
+Passos:
+1. Fazer uma repetição de 1 até 100.
+2. Para cada número, calcular o resto da divisão por 2.
+3. Se o resto for zero, o número é par; senão, ímpar.
+4. Mostrar o número e se é par ou ímpar.
+
+-----------------------------------------
+
+5) Calcular a média de 3 notas e dizer se está aprovado (média ≥ 7)
+
+Explicação:
+- Somamos as 3 notas.
+- Dividimos a soma por 3 para achar a média.
+- Se a média for maior ou igual a 7, o aluno está aprovado.
+- Caso contrário, está reprovado.
+
+Passos:
+1. Receber as 3 notas.
+2. Somar as notas.
+3. Dividir a soma por 3 para obter a média.
+4. Verificar se a média é maior ou igual a 7.
+5. Informar a situação: "Aprovado" ou "Reprovado".
+
+-----------------------------------------
